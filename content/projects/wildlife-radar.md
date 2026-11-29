@@ -1,5 +1,6 @@
 ---
 title: "Wildlife Radar"
+link: "https://wildliferadar.yasharma.com/"
 date: 2026-11-26T09:00:00-08:00
 description: "A map of 13,242 real wild animals that researchers tagged, 242 species, replayed from public tracking data."
 summary: "Every dot is a real wild animal that researchers tagged: 13,242 animals across 242 species, from 1972 to 2026. Press play and watch them move."

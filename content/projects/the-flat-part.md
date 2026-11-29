@@ -1,13 +1,14 @@
 ---
 title: "The Flat Part"
+link: "https://theflatpart.yasharma.com/"
 date: 2026-11-28T09:00:00-08:00
 description: "An interactive talk about how fast AI is moving, and how far it has actually reached. Press → to advance."
-summary: "A talk that starts as a dull slide and turns into a climb: the AI capability curve as a tower of slides into space, what that tower stands on, and how far the tide has actually come into the economy."
+summary: "An interactive talk on how fast AI is moving, and how far it has reached. Borrowed from The Last Boring Slide by its creator, with two scenes added."
 draft: false
 comments: false
 ---
 
-**[Watch the talk →](https://claude.ai/artifact/5R5s2TddVWZZKcX3SeFaKq)** Use the arrow keys or tap to advance.
+**[Watch the talk →](https://theflatpart.yasharma.com/)** Use the arrow keys or tap to advance.
 
 Our gut expects tomorrow to look like today. This talk is built to fight that. It opens as a deliberately dull slide, then plots METR's measure of how long a task AI agents can finish on their own. When the line leaves the slide, more slides stack up to hold it, until the tower reaches the edge of space. Near the end you're back on the ground, looking up: *you are here, and this is the flat part.*
 
