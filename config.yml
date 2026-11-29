@@ -97,6 +97,10 @@ menu:
       name: notes
       url: /notes/
       weight: 10
+    - identifier: projects
+      name: projects
+      url: /projects/
+      weight: 15
     - identifier: blog
       name: blog
       url: /blog/
