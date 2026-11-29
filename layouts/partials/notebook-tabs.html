@@ -1,0 +1,7 @@
+{{- /* One row of tabs shared by Notes, Places and Reading: the personal side of the site. */ -}}
+{{- $here := .RelPermalink -}}
+<nav class="notebook-tabs" aria-label="Notebook">
+  {{- range slice (dict "name" "Notes" "url" "/notes/") (dict "name" "Places" "url" "/places/") (dict "name" "Reading" "url" "/reading/") }}
+  <a href="{{ .url | relURL }}"{{ if hasPrefix $here (.url | relURL) }} aria-current="page"{{ end }}>{{ .name }}</a>
+  {{- end }}
+</nav>

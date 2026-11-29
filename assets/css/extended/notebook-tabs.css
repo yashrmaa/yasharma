@@ -1,0 +1,26 @@
+/* Tabs that join Notes, Places and Reading into one notebook. */
+.notebook-tabs {
+  display: flex;
+  gap: 4px;
+  margin: 4px 0 22px;
+  padding: 3px;
+  width: fit-content;
+  max-width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  font-size: 14px;
+}
+.notebook-tabs a {
+  padding: 5px 14px;
+  border-radius: 999px;
+  color: var(--secondary);
+  text-decoration: none;
+  white-space: nowrap;
+}
+.notebook-tabs a:hover { color: var(--primary); }
+.notebook-tabs a[aria-current="page"] {
+  background: var(--primary);
+  color: var(--theme);
+}
+.notebook-tabs a:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+.places-page > .notebook-tabs { margin-left: auto; margin-right: auto; }
