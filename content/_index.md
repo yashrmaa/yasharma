@@ -43,12 +43,18 @@ The complexity of human bodies make medical diagnosis incredibly challenging. Me
 
 ### Other projects
 
+* [Wildlife Radar](https://wildliferadar.yasharma.com/): a map of 13,242 real wild animals that researchers tagged, across 242 species. Press play and watch them move.
+
+* [The Flat Part](https://theflatpart.yasharma.com/): an interactive talk about how fast AI is moving, and how far it has actually reached. Borrowed from *The Last Boring Slide* and modified.
+
 * I built the easter egg on [Isaac Newton](https://www.google.com/search?hl=en&q=Isaac%20newton) as a training project. **Google Isaac Newton and click that apple tree.**  
 
 * I wanted all the substacks and blogs that I follow to be at one place and have an AI to know what my interests and feature only the ones that I would want to read. The AI part is unfinished but the newsletter is [here](https://yasharma.com/blog/).
 
 * I vibe-coded an [iOS app](https://github.com/yashrmaa/noisemeter) that measures noise and tells me it's impact on my health.
 
+
+[→ All projects](/projects/)
 
 ## Selected writing
 
