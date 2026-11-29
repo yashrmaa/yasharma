@@ -99,7 +99,7 @@ menu:
       weight: 20
     - identifier: notes
       name: notes
-      url: /notes/
+      url: https://notes.yasharma.com/
       weight: 30
 
 pygmentsUseClasses: true
