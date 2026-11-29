@@ -1,4 +1,6 @@
 ---
+build:
+  list: never
 title: "OraMatch"
 date: 2024-07-28T09:56:29-04:00
 draft: false
