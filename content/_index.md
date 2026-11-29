@@ -45,7 +45,7 @@ The complexity of human bodies make medical diagnosis incredibly challenging. Me
 
 * [Wildlife Radar](https://wildliferadar.yasharma.com/): a map of 13,242 real wild animals that researchers tagged, across 242 species. Press play and watch them move.
 
-* [The Last Boring Slide](/projects/the-last-boring-slide/): an interactive talk about how fast AI is moving, and how far it has actually reached.
+* [The Flat Part](/projects/the-flat-part/): an interactive talk about how fast AI is moving, and how far it has actually reached. Borrowed from *The Last Boring Slide* and modified.
 
 * I built the easter egg on [Isaac Newton](https://www.google.com/search?hl=en&q=Isaac%20newton) as a training project. **Google Isaac Newton and click that apple tree.**  
 
