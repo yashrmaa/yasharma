@@ -89,30 +89,18 @@ params:
 
 menu:
   main:
-    - identifier: work
-      name: work
-      url: /#work
-      weight: 5
-    - identifier: notes
-      name: notes
-      url: /notes/
-      weight: 10
     - identifier: projects
       name: projects
       url: /projects/
-      weight: 15
-    - identifier: blog
-      name: blog
+      weight: 10
+    - identifier: writing
+      name: writing
       url: /blog/
       weight: 20
-    - identifier: reading
-      name: reading
-      url: /reading/
+    - identifier: notes
+      name: notes
+      url: https://notes.yasharma.com/
       weight: 30
-    - identifier: places
-      name: places
-      url: /places/
-      weight: 40
 
 pygmentsUseClasses: true
 markup:

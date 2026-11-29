@@ -7,6 +7,7 @@
   {{ $categories = $categories | append .category }}
 {{ end }}
 <div class="places-page" data-places-page>
+  {{ partial "notebook-tabs.html" . }}
   <script id="places-data" type="application/json">{{ $places | jsonify | safeJS }}</script>
   <header class="places-intro">
     <div>

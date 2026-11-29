@@ -1,4 +1,7 @@
 ---
+layout: reading
+ShowReadingTime: false
+ShowWordCount: false
 title: "Reading List"
 date: 2026-08-04T14:09:41-04:00
 draft: false
