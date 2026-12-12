@@ -8,3 +8,8 @@ node_modules/
 .env.*
 !.env.example
 .dev.vars*
+
+# Private pages: plaintext sources and link keys never get committed (the repo is public).
+# Only the encrypted output in static/p/ is published. See tools/private-pages/build.mjs.
+/private/
+/content/moving-sale/
