@@ -292,7 +292,7 @@ const SALE = /*__SALE__*/null;
   const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const isTodo = v => !v || /^\[.*\]$/.test(String(v).trim());
   const show = v => isTodo(v) ? '<span class="todo">' + esc(v || "[missing]") + '</span>' : esc(v);
-  const STATUS = { available: "Available", pending: "On hold", sold: "Sold" };
+  const STATUS = { available: "Available", pending: "Reserved", sold: "Sold" };
   const ORDER = { available: 0, pending: 1, sold: 2 };
   const status = it => (STATUS[(it.status || "").toLowerCase()] ? it.status.toLowerCase() : "available");
   const amount = p => /free/i.test(p) ? 0 : Number(String(p).replace(/[^0-9.]/g, "")) || 0;
