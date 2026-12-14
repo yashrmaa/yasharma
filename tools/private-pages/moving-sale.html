@@ -333,7 +333,7 @@ const SALE = /*__SALE__*/null;
     (prices.length ? "<li><b>" + (Math.min(...prices) === 0 ? "Free" : "$" + Math.min(...prices)) + "–$" + Math.max(...prices) + "</b>price range</li>" : "") +
     (free ? "<li><b>" + free + "</b>free</li>" : "");
   const contactHtml = phone || email
-    ? [phone && 'Text <a href="sms:' + esc(phone) + '">' + esc(phoneText) + "</a>", email && 'email <a href="mailto:' + esc(email) + '">' + esc(email) + "</a>"].filter(Boolean).join("<br>")
+    ? [phone && 'Text <a href="sms:' + esc(phone) + '">' + esc(phoneText) + "</a>", email && 'email <a href="mailto:' + esc(email) + '">' + esc(email) + "</a>"].concat((SALE.otherContacts || []).map(esc)).filter(Boolean).join("<br>")
     : show(contact);
   $("facts").innerHTML =
     '<div class="fact">' + ICON.pin + "<div><dt>Pickup</dt><dd>" + show(SALE.pickup) + "</dd></div></div>" +
