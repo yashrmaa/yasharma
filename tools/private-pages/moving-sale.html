@@ -325,7 +325,7 @@ const SALE = /*__SALE__*/null;
   $("intro").textContent = SALE.intro || "";
   const area = (SALE.pickup || "").split(",")[0];
   $("eyebrow").textContent = "Pickup only" + (area && !isTodo(area) ? " · " + area : "");
-  const left = items.filter(it => it._s !== "sold");
+  const left = items.filter(it => it._s === "available");
   const prices = left.map(it => amount(it.price));
   const free = left.filter(it => amount(it.price) === 0).length;
   $("stats").innerHTML =
