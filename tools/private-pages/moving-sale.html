@@ -330,8 +330,8 @@ const SALE = /*__SALE__*/null;
   const free = left.filter(it => amount(it.price) === 0).length;
   $("stats").innerHTML =
     "<li><b>" + left.length + "</b>" + (left.length === 1 ? "item" : "items") + " left</li>" +
-    (prices.length ? "<li><b>" + (Math.min(...prices) === 0 ? "Free" : "$" + Math.min(...prices)) + "–$" + Math.max(...prices) + "</b>price range</li>" : "") +
-    (free ? "<li><b>" + free + "</b>free</li>" : "");
+    (prices.length && Math.max(...prices) === 0 ? "<li><b>Everything</b>free</li>" : prices.length ? "<li><b>" + (Math.min(...prices) === 0 ? "Free" : "$" + Math.min(...prices)) + "–$" + Math.max(...prices) + "</b>price range</li>" : "") +
+    (free && free < prices.length ? "<li><b>" + free + "</b>free</li>" : "");
   const contactHtml = phone || email
     ? [phone && 'Text <a href="sms:' + esc(phone) + '">' + esc(phoneText) + "</a>", email && 'email <a href="mailto:' + esc(email) + '">' + esc(email) + "</a>"].concat((SALE.otherContacts || []).map(esc)).filter(Boolean).join("<br>")
     : show(contact);
