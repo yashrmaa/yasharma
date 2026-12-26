@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Three places, three centuries</title>
+<meta name="description" content="A walkable 3D time machine. Stand in Chittorgarh in Rajasthan, on the Thames in London, or at the tip of Manhattan, then switch between the 1400s, 1500s and 1600s on the same spot. Talk to people, play a guided film, and turn on a lens that colours everything by how sure historians are. History explorer, virtual tour, living history diorama.">
+<link rel="canonical" href="https://yasharma.com/three-places/">
+<link rel="icon" href="/favicon.ico">
+<meta property="og:title" content="Three places, three centuries">
+<meta property="og:description" content="A walkable 3D time machine. Stand in Chittorgarh in Rajasthan, on the Thames in London, or at the tip of Manhattan, then switch between the 1400s, 1500s and 1600s on the same spot. Talk to people, play a guided film, and turn on a lens that colours everything by how sure historians are. History explorer, virtual tour, living history diorama.">
+<meta property="og:url" content="https://yasharma.com/three-places/">
+<meta property="og:image" content="https://yasharma.com/three-places/img/london-1600.jpg">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Alegreya+Sans:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="css/site.css"></head>
+<body class="intro">
+<canvas id="view" aria-label="3D view of the past. Drag to look, W A S D to walk."></canvas>
+<div id="pins"></div>
+<header id="head"><button id="bhome" aria-label="All nine scenes">All scenes</button><p><span id="where"></span>, <span id="region"></span></p><h1 id="when"></h1><p id="ttl"></p><p id="line"></p></header>
+<nav id="tools"><button id="bfilm" aria-pressed="false">Play film</button><button id="blens" aria-pressed="false">How sure are we?</button><button id="bnotes" aria-pressed="false">Field notes</button><button id="bfly" aria-pressed="false">Rise above</button><button id="bsound" aria-pressed="false">Sound off</button></nav>
+<div id="key" hidden></div>
+<footer id="dock"><div id="places" role="group" aria-label="Place"></div><div id="years" role="group" aria-label="Century"></div></footer>
+<article id="card" hidden><button id="cx" aria-label="Close">×</button><span id="clv" class="lv"></span><h2 id="ctitle"></h2><p id="ctext"></p><p class="how"><b>How we know.</b> <span id="chow"></span></p></article>
+<article id="say" hidden><button id="sx" aria-label="Close">×</button><b id="sname"></b><p id="stext"></p><small id="ssrc"></small></article>
+<aside id="notes" hidden><button id="nx" aria-label="Close notes">×</button><h2>Field notes</h2>
+<h3>How sure are we here?</h3><div id="bar"></div><p>The marked things in this scene, graded by me. Tap one to look at it.</p><div id="list"></div><ul id="levels"></ul>
+<h3>A day here</h3><dl id="life"></dl><h3>Films and facts</h3><dl id="myth"></dl>
+<h3>What I changed</h3><p>Major buildings are close to real size, but the ground between them is squeezed so that you can walk it. Street plans are partly mine. Faces, smells, disease and noise are far milder than the truth.</p>
+<h3>Sources</h3><ul id="src"></ul></aside>
+<p id="cap" hidden></p><p id="hint" hidden><b>Drag</b> to look. <b>W A S D</b> or arrows to walk, <b>Shift</b> to run. On a phone, push the lower left of the screen.</p>
+<div id="stick" hidden><i id="nub"></i></div>
+<div id="veil" class="on"><p id="vplace">Opening the past</p><p id="vyear">1400</p></div>
+<main id="intro"><div id="lead"><h1>Three places, three centuries</h1><p>One city grows, one falls, and one has not been invented yet. Walk through all three, and see how much of the picture we really know.</p><button id="film0">Play the film</button></div><div id="grid"></div></main>
+<script src="js/three.min.js"></script><script src="js/kit.js"></script><script src="js/chittor.js"></script><script src="js/london.js"></script><script src="js/manhattan.js"></script><script src="js/films.js"></script><script src="js/main.js"></script>
+</body></html>
