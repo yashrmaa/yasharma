@@ -2,7 +2,7 @@
 {
 const P = DATA, ORDER = ['chittor', 'london', 'manhattan'], me = View.me, body = document.body;
 const LV = [['My best guess', '#ff4d7d', 'Invented to fill a gap, using what was normal nearby.'], ['Reasoned', '#ff8a2a', 'Worked out from digs, similar places and later evidence.'], ['Recorded', '#ffc928', 'Someone wrote it down, drew it or measured it then.'], ['Still standing', '#4ea1ff', 'You can go and touch it, or its remains.']];
-let cur = { place: 'chittor', i: 0, s: 0 }, busy = false, film = null, touched = 0, glide = null, T = 0;
+let cur = { place: 'chittor', i: 0, s: 0 }, busy = false, asked = 0, film = null, touched = 0, glide = null, T = 0;
 const scene = () => P[cur.place].scenes[cur.i], spot = () => scene().spots[cur.s], wait = ms => new Promise(r => setTimeout(r, ms)), on = (id, f) => $(id).onclick = f;
 
 // the wider history around the scene you are standing in
@@ -11,7 +11,8 @@ function story(v) { $('story').hidden = !v; press('bstory', v); if (!v) return; 
   $('shead').textContent = t.head; $('sbody').innerHTML = t.text.map(x => `<p>${x}</p>`).join(''); $('stime').innerHTML = t.time.map(([y, x]) => `<li${y[0] == '*' ? ' class="now"' : ''}><b>${y.replace('*', '')}</b><span>${x}</span></li>`).join(''); $('sworld').innerHTML = li(t.world); $('snext').textContent = t.next; }
 
 async function go(place, i, s = 0, o = {}) {
-  if (busy) return; busy = true; const y0 = View.cur ? scene().year : 1400, d = P[place].scenes[i], q = d.spots[s]; card(null); $('say').hidden = true; story(false); glide = null;
+  const turn = ++asked; while (busy) { await wait(40); if (turn != asked) return; } // the latest choice waits its turn
+  busy = true; const y0 = View.cur ? scene().year : 1400, d = P[place].scenes[i], q = d.spots[s]; card(null); $('say').hidden = true; story(false); glide = null;
   if (!o.soft) { $('veil').classList.add('on'); $('vplace').textContent = P[place].name; }
   const ready = View.show(q, { yaw: q.yaw, pitch: q.pitch, T: o.soft ? 1.6 : .01 }); let err = null; ready.catch(e => { err = e; });
   if (!o.soft) { const n = View.still ? 1 : 12; for (let k = 0; k <= n; k++) { $('vyear').textContent = Math.round(y0 + (d.year - y0) * k / n); await wait(45); } }
