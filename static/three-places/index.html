@@ -15,9 +15,10 @@
 <canvas id="view" tabindex="0" aria-label="360 degree view of the past. Drag or use the arrow keys to look around."></canvas>
 <div id="pins"></div>
 <header id="head"><button id="bhome">All nine scenes</button><h1 id="when"></h1><p id="where"></p><p id="ttl"></p><p id="spot"></p></header>
-<nav id="tools" aria-label="View"><button id="bfilm" aria-pressed="false">Play film</button><button id="bnotes" aria-pressed="false">Field notes</button><button id="bsound" aria-pressed="false">Sound off</button></nav>
+<nav id="tools" aria-label="View"><button id="bstory" aria-pressed="false">The story</button><button id="bfilm" aria-pressed="false">Play film</button><button id="bnotes" aria-pressed="false">Field notes</button><button id="bsound" aria-pressed="false">Sound off</button></nav>
 <footer id="dock"><div id="places" role="group" aria-label="Place"></div><div id="years" role="group" aria-label="Year"></div></footer>
 <article id="card" hidden><button id="cx" aria-label="Close">×</button><span id="clv" class="lv"></span><h2 id="ctitle"></h2><p id="ctext"></p><p class="how"><b>How we know.</b> <span id="chow"></span></p></article>
+<aside id="story" aria-label="What was going on" hidden><button id="tx" aria-label="Close the story">×</button><h2 id="shead"></h2><div id="sbody"></div><h3>How it got here</h3><ol id="stime"></ol><h3>Meanwhile, elsewhere</h3><ul id="sworld"></ul><h3>What comes next</h3><p id="snext"></p></aside>
 <article id="say" hidden><button id="sx" aria-label="Close">×</button><b id="sname"></b><p id="stext"></p><small id="ssrc"></small></article>
 <aside id="notes" hidden><button id="nx" aria-label="Close notes">×</button><h2>Field notes</h2><p id="line"></p>
 <h3>How sure are we here?</h3><div id="bar"></div><p>I graded each marked thing. Tap one to look at it.</p><div id="list"></div><ul id="levels"></ul>
@@ -26,6 +27,6 @@
 <h3>Sources</h3><ul id="src"></ul><p class="cr">Pictures rendered in Blender. Surfaces, skies, trees and ships are scans and models from Poly Haven (CC0).</p></aside>
 <p id="cap" hidden></p><p id="hint" hidden><b>Drag</b> to look around. Tap an <b>arrow</b> on the ground to walk there.</p>
 <div id="veil"><p id="vplace">Opening the past</p><p id="vyear">1400</p></div>
-<main id="intro"><div id="lead"><h1>Three places, three centuries</h1><p>Stand in Rajasthan, London and Manhattan between 1450 and 1684. Look in any direction, and see how much of the picture we really know.</p><button id="film0">Play the film</button></div><div id="grid"></div></main>
-<script src="js/three.min.js"></script><script src="js/data.js"></script><script src="js/sound.js"></script><script src="js/view.js"></script><script src="js/main.js"></script>
+<main id="intro"><div id="lead"><h1>Three places, three centuries</h1><p>Stand in Rajasthan, London and Manhattan between 1450 and 1684. Look in any direction, and see how much of the picture we really know.</p><button id="film0">Play the film</button></div><section id="ages"><h2>What was going on?</h2><div></div></section><div id="grid"></div></main>
+<script src="js/three.min.js"></script><script src="js/data.js"></script><script src="js/story.js"></script><script src="js/sound.js"></script><script src="js/view.js"></script><script src="js/main.js"></script>
 </body></html>
